@@ -1,16 +1,29 @@
-## Hi there 👋
+## Hi, I'm Edwin 👋
 
-<!--
-**ngobeniew/ngobeniew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT student in Pretoria, South Africa. My interests sit across cybersecurity,
+software development, AI engineering, and IT support — still figuring out which
+one I want to go deepest on.
 
-Here are some ideas to get you started:
+### Languages
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```text
+Java        ████████████████░░░░  Comfortable
+SQL         ████████░░░░░░░░░░░░  Basics
+Python      ████░░░░░░░░░░░░░░░░  Just starting
+JavaScript  ██░░░░░░░░░░░░░░░░░░  Next up
+```
+
+### Areas I'm exploring
+
+`Cybersecurity` · `Software Development` · `AI Engineering` · `IT Support`
+
+### Past projects
+
+Coursework and personal builds — see [java-projects](https://github.com/ngobeniew/java-projects):
+
+- **StudExpenses** — Swing desktop expense tracker with monthly summaries and file persistence
+- **BasicUnitsOfTime** — console time conversion tool
+
+### Reach me
+
+- Email: ngobeniew@gmail.com
