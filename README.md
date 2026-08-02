@@ -8,6 +8,8 @@ one I want to go deepest on.
 
 ```text
 Java        ████████████████░░░░  Comfortable
+HTML        ████████████░░░░░░░░  Comfortable
+CSS         ██████████░░░░░░░░░░  Comfortable
 SQL         ████████░░░░░░░░░░░░  Basics
 Python      ████░░░░░░░░░░░░░░░░  Just starting
 JavaScript  ██░░░░░░░░░░░░░░░░░░  Next up
