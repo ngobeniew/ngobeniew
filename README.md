@@ -19,12 +19,12 @@ JavaScript  ██░░░░░░░░░░░░░░░░░░  Next u
 
 `Cybersecurity` · `Software Development` · `AI Engineering` · `IT Support`
 
-### Past projects
+### Projects
 
-Coursework and personal builds — see [java-projects](https://github.com/ngobeniew/java-projects):
-
-- **StudExpenses** — Swing desktop expense tracker with monthly summaries and file persistence
-- **BasicUnitsOfTime** — console time conversion tool
+- **[java-projects](https://github.com/ngobeniew/java-projects)** — StudExpenses,
+  a Swing desktop expense tracker, and BasicUnitsOfTime, a console conversion tool
+- **[pablo](https://github.com/ngobeniew/pablo)** — a static biography page in
+  plain HTML and CSS · [live](https://ngobeniew.github.io/pablo/)
 
 ### Reach me
 
