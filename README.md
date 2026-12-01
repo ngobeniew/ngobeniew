@@ -1,31 +1,26 @@
-## Hi, I'm Edwin 👋
+# Edwin Ngobeni
 
-IT student in Pretoria, South Africa. My interests sit across cybersecurity,
-software development, AI engineering, and IT support — still figuring out which
-one I want to go deepest on.
+IT student in Pretoria, South Africa. I’m exploring cybersecurity, software development, AI engineering, and IT support.
 
-### Languages
+## Projects
 
-```text
-Java        ████████████████░░░░  Comfortable
-HTML        ████████████░░░░░░░░  Comfortable
-CSS         ██████████░░░░░░░░░░  Comfortable
-SQL         ████████░░░░░░░░░░░░  Basics
-Python      ████░░░░░░░░░░░░░░░░  Just starting
-JavaScript  ██░░░░░░░░░░░░░░░░░░  Next up
-```
+| Project | What I built | Stack |
+| --- | --- | --- |
+| [StatTips](https://github.com/ngobeniew/stattips) | Backend that combines football fixtures, form, and odds to generate predictions | PHP, JSON |
+| [StudExpenses](https://github.com/ngobeniew/java-projects) | Desktop expense tracker | Java, Swing |
+| [BasicUnitsOfTime](https://github.com/ngobeniew/java-projects) | Console time-unit converter | Java |
+| [pablo](https://github.com/ngobeniew/pablo) | Static biography page · [Live site](https://ngobeniew.github.io/pablo/) | HTML, CSS |
 
-### Areas I'm exploring
+## Skills
 
-`Cybersecurity` · `Software Development` · `AI Engineering` · `IT Support`
+Comfortable with Java, HTML, and CSS. Working through SQL basics and learning Python. JavaScript is next.
 
-### Projects
+## GitHub activity
 
-- **[java-projects](https://github.com/ngobeniew/java-projects)** — StudExpenses,
-  a Swing desktop expense tracker, and BasicUnitsOfTime, a console conversion tool
-- **[pablo](https://github.com/ngobeniew/pablo)** — a static biography page in
-  plain HTML and CSS · [live](https://ngobeniew.github.io/pablo/)
+[![Isometric snapshot of my GitHub contributions](assets/contributions.svg)](https://github.com/ngobeniew#contributions)
 
-### Reach me
+[View my live contribution calendar](https://github.com/ngobeniew#contributions)
 
-- Email: ngobeniew@gmail.com
+## Contact
+
+[ngobeniew@gmail.com](mailto:ngobeniew@gmail.com)
