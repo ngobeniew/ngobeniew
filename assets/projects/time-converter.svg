@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 162" role="img" aria-labelledby="title description">
+  <title id="title">BasicUnitsOfTime</title>
+  <desc id="description">Console time-unit converter. Java.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#111c32"/>
+      <stop offset="1" stop-color="#213951"/>
+    </linearGradient>
+  </defs>
+  <rect x="22" y="28" width="408" height="128" rx="22" fill="#0b1423" opacity=".22"/>
+  <rect x="12" y="23" width="408" height="126" rx="19" fill="#62538b"/>
+  <rect x="8" y="9" width="408" height="128" rx="18" fill="url(#surface)" stroke="#62538b" stroke-width="2"/>
+  <path d="M23 39v60" stroke="#c7b4ff" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="39" y="49" fill="#f6f8ff" font-size="26" font-weight="700">BasicUnitsOfTime</text>
+    <text x="39" y="77" fill="#c3d4e7" font-size="17">Console time-unit converter</text>
+    <text x="39" y="106" fill="#c7b4ff" font-size="14" font-weight="600">Java</text>
+  </g>
+  <path d="M374 56l15-15m-10 0h10v10" fill="none" stroke="#c7b4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
