@@ -4,12 +4,15 @@ IT student in Pretoria, South Africa. I’m exploring cybersecurity, software de
 
 ## Projects
 
-| Project | What I built | Stack |
-| --- | --- | --- |
-| [StatTips](https://github.com/ngobeniew/stattips) | Backend that combines football fixtures, form, and odds to generate predictions | PHP, JSON |
-| [StudExpenses](https://github.com/ngobeniew/java-projects) | Desktop expense tracker | Java, Swing |
-| [BasicUnitsOfTime](https://github.com/ngobeniew/java-projects) | Console time-unit converter | Java |
-| [pablo](https://github.com/ngobeniew/pablo) | Static biography page · [Live site](https://ngobeniew.github.io/pablo/) | HTML, CSS |
+### Featured · [StatTips](https://github.com/ngobeniew/stattips)
+
+A PHP backend that combines football fixtures, team form, and odds to generate match predictions and serve them through a JSON API.
+
+**Also built**
+
+- **[StudExpenses](https://github.com/ngobeniew/java-projects)** · A desktop expense tracker built with Java and Swing.
+- **[BasicUnitsOfTime](https://github.com/ngobeniew/java-projects)** · A Java console tool for converting time units.
+- **[pablo](https://github.com/ngobeniew/pablo)** · A static biography page built with HTML and CSS. [Live site](https://ngobeniew.github.io/pablo/)
 
 ## Skills
 
