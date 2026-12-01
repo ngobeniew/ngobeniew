@@ -4,15 +4,17 @@ IT student in Pretoria, South Africa. I’m exploring cybersecurity, software de
 
 ## Projects
 
-### Featured · [StatTips](https://github.com/ngobeniew/stattips)
+<p>
+<a href='https://github.com/ngobeniew/stattips'><img src='assets/projects/stattips.svg' width='48%' alt='StatTips - Football match predictions - PHP / JSON'></a>
+<a href='https://github.com/ngobeniew/java-projects'><img src='assets/projects/studexpenses.svg' width='48%' alt='StudExpenses - Desktop expense tracker - Java / Swing'></a>
+</p>
 
-A PHP backend that combines football fixtures, team form, and odds to generate match predictions and serve them through a JSON API.
+<p>
+<a href='https://github.com/ngobeniew/java-projects'><img src='assets/projects/time-converter.svg' width='48%' alt='BasicUnitsOfTime - Console time-unit converter - Java'></a>
+<a href='https://github.com/ngobeniew/pablo'><img src='assets/projects/pablo.svg' width='48%' alt='pablo - Static biography page - HTML / CSS'></a>
+</p>
 
-**Also built**
-
-- **[StudExpenses](https://github.com/ngobeniew/java-projects)** · A desktop expense tracker built with Java and Swing.
-- **[BasicUnitsOfTime](https://github.com/ngobeniew/java-projects)** · A Java console tool for converting time units.
-- **[pablo](https://github.com/ngobeniew/pablo)** · A static biography page built with HTML and CSS. [Live site](https://ngobeniew.github.io/pablo/)
+[View pablo live](https://ngobeniew.github.io/pablo/)
 
 ## Skills
 
