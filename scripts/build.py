@@ -74,6 +74,40 @@ def hero(t):
     return svg(w, h, "Edwin Ngobeni. IT student in Pretoria. I build for fun and love of the game :)", "".join(body), t)
 
 
+LINKS = [
+    ("site", "ngobeni.dev", "PORTFOLIO"),
+    ("demo", "Touchline demo", "TRY IT LIVE"),
+    ("mail", "Email me", "NGOBENIEW@GMAIL.COM"),
+]
+
+
+def icon(kind, x, y, colour):
+    """A 36px line icon whose top-left corner is at x, y."""
+    s = f'fill="none" stroke="{colour}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"'
+    if kind == "site":  # globe
+        return (f'<g {s}><circle cx="{x + 18}" cy="{y + 18}" r="16"/><ellipse cx="{x + 18}" cy="{y + 18}" rx="7" ry="16"/>'
+                f'<path d="M{x + 2} {y + 18}H{x + 34}"/></g>')
+    if kind == "demo":  # play
+        return f'<path d="M{x + 8} {y + 3}L{x + 32} {y + 18}L{x + 8} {y + 33}Z" {s}/>'
+    return (f'<g {s}><rect x="{x + 1}" y="{y + 5}" width="34" height="26" rx="4"/>'  # envelope
+            f'<path d="M{x + 3} {y + 8}L{x + 18} {y + 20}L{x + 33} {y + 8}"/></g>')
+
+
+def button(t, kind, label, caption):
+    w, h = 400, 112
+    hot = kind == "demo"
+    fill, ink, sub = (t["accent"], t["on"], t["on"]) if hot else (t["panel"], t["fg"], t["muted"])
+    body = (f'<rect x="7" y="1" width="{w - 14}" height="{h - 2}" rx="16" fill="{fill}" '
+            f'stroke="{t["accent"] if hot else t["edge"]}" stroke-width="2"/>'
+            + icon(kind, 30, 38, ink if hot else t["accent"])
+            + text(90, 56, label, 32, ink, 750, spacing=-0.5)
+            + text(91, 84, caption, 15, sub, 650, MONO, spacing=1.6)
+            + f'<path d="M{w - 46} {h / 2 - 8}L{w - 36} {h / 2}L{w - 46} {h / 2 + 8}" fill="none" stroke="{ink}" '
+              f'stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="{1 if hot else .5}"/>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
+            f'aria-label="{esc(label)}"><title>{esc(label)}</title>{body}</svg>\n')
+
+
 def touchline(t):
     w, h = 1200, 700
     stages = [("01", "Collect", "3 bookmakers"), ("02", "Match", "one fixture list"), ("03", "Store", "every price move"),
@@ -185,6 +219,8 @@ def main():
         write("hero", hero)
         write("touchline", touchline)
         write("toolkit", toolkit)
+        for kind, label, caption in LINKS:
+            write(f"link-{kind}", button, kind, label, caption)
         for n, name, desc, stack, slug in PROJECTS:
             write(f"project-{slug}", project, n, name, desc, stack)
     write("activity", activity, contributions())

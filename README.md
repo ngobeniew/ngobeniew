@@ -1,10 +1,6 @@
 <a href="https://ngobeni.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="Edwin Ngobeni. IT student in Pretoria, South Africa. I build for fun and love of the game :)"></picture></a>
 
-<p align="center">
-  <a href="https://ngobeni.dev"><b>ngobeni.dev</b></a> &nbsp;·&nbsp;
-  <a href="https://ngobeni.dev/touchline/demo/"><b>Touchline demo</b></a> &nbsp;·&nbsp;
-  <a href="mailto:ngobeniew@gmail.com"><b>ngobeniew@gmail.com</b></a>
-</p>
+<p align="center"><a href="https://ngobeni.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-site-light.svg"><img src="assets/link-site-dark.svg" width="33%" alt="ngobeni.dev, my portfolio"></picture></a><a href="https://ngobeni.dev/touchline/demo/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-demo-light.svg"><img src="assets/link-demo-dark.svg" width="33%" alt="Try the Touchline demo"></picture></a><a href="mailto:ngobeniew@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-mail-light.svg"><img src="assets/link-mail-dark.svg" width="33%" alt="Email me at ngobeniew@gmail.com"></picture></a></p>
 
 <a href="https://ngobeni.dev/touchline/demo/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/touchline-light.svg"><img src="assets/touchline-dark.svg" width="100%" alt="Touchline: a football odds pipeline. Collect from three bookmakers, match fixtures, store every price move, compare in-sync prices, settle results, research."></picture></a>
 
