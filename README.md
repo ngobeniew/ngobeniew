@@ -1,4 +1,4 @@
-<a href="https://ngobeni.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="Edwin Ngobeni. IT student in Pretoria, South Africa. I build tools I'd actually use, then run them for real."></picture></a>
+<a href="https://ngobeni.dev"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="Edwin Ngobeni. IT student in Pretoria, South Africa. I build for fun and love of the game :)"></picture></a>
 
 <p align="center">
   <a href="https://ngobeni.dev"><b>ngobeni.dev</b></a> &nbsp;·&nbsp;

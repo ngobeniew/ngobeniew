@@ -69,9 +69,9 @@ def hero(t):
         text(60, 222, "Edwin", 118, t["fg"], 800, spacing=-4),
         f'<text x="60" y="334" font-family="{SANS}" font-size="118" font-weight="800" fill="{t["fg"]}" letter-spacing="-4">'
         f'Ngobeni<tspan fill="{t["accent"]}">.</tspan></text>',
-        text(64, 420, "I build tools I'd actually use, then run them for real.", 30, t["muted"], 450),
+        text(64, 420, "I build for fun and love of the game :)", 30, t["muted"], 450),
     ]
-    return svg(w, h, "Edwin Ngobeni. IT student in Pretoria. I build tools I'd actually use, then run them for real.", "".join(body), t)
+    return svg(w, h, "Edwin Ngobeni. IT student in Pretoria. I build for fun and love of the game :)", "".join(body), t)
 
 
 def touchline(t):
