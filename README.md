@@ -1,8 +1,14 @@
 # Edwin Ngobeni
 
-IT student in Pretoria, South Africa. I’m exploring cybersecurity, software development, AI engineering, and IT support.
+IT student at Tshwane University of Technology in Pretoria. I learn by building tools I'd actually use, then running them for real. Portfolio: **[ngobeni.dev](https://ngobeni.dev)**
 
-## Projects
+## Featured: Touchline
+
+A football odds research tool. It collects prices from three bookmakers, matches the same fixture across all of them, tracks every price movement until kickoff and settles results automatically from ESPN and TheSportsDB. Self-hosted on an Ubuntu VPS behind Caddy and Cloudflare.
+
+**[Try the demo](https://ngobeni.dev/touchline/demo/)** · **[Pipeline stats](https://ngobeni.dev/touchline/#stats)** · Python, Django, SQLite, JavaScript, Web Push. The source is private, and a read-only demo with sample data is public.
+
+## Other projects
 
 <p>
 <a href='https://github.com/ngobeniew/stattips'><img src='assets/projects/stattips.svg' width='48%' alt='StatTips - Football match predictions - PHP / JSON'></a>
@@ -18,7 +24,11 @@ IT student in Pretoria, South Africa. I’m exploring cybersecurity, software de
 
 ## Skills
 
-Comfortable with Java, HTML, and CSS. Working through SQL basics and learning Python. JavaScript is next.
+**Use day to day:** Python, Django, JavaScript, HTML, CSS, SQL (SQLite), Java
+
+**Run and deploy:** Linux (Ubuntu), systemd, Caddy, Cloudflare, Git
+
+**Exploring:** cybersecurity, AI-assisted development
 
 ## GitHub activity
 
@@ -28,4 +38,4 @@ Comfortable with Java, HTML, and CSS. Working through SQL basics and learning Py
 
 ## Contact
 
-[ngobeniew@gmail.com](mailto:ngobeniew@gmail.com)
+[ngobeniew@gmail.com](mailto:ngobeniew@gmail.com) · [ngobeni.dev](https://ngobeni.dev)
